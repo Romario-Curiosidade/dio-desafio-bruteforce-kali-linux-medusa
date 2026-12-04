@@ -31,7 +31,7 @@ Você encontra o arquivo, e escolhe na opção de Utilizar um disco rígido virt
 Pronto a máquina virtual Kali-Linux foi instalada no seu Gerenciador do VirtualBox.
 
 
-Agora devemos fazer o mesmo procedimento para uma segunda máquina virtual que será a nossa ma´quina virtual "cobaia" chamada de Metasploitable. 
+Agora devemos fazer o mesmo procedimento para uma segunda máquina virtual que será a nossa máquina virtual "cobaia" chamada de Metasploitable. 
 
 Assim testaremos os comandos da ferramenta Medusa nela.
 
