@@ -8,4 +8,4 @@ E então escolha a sua plataforma do seu computador que você vai instalar o Ger
 
 Com o VirtualBox instalado na sua máquina, entre em Novo.
 
-![Nova máquina virtual](a-nova-maquina-virtual.jpg)
+![Nova máquina virtual](./imagens/a-nova-maquina-virtual.jpg)
