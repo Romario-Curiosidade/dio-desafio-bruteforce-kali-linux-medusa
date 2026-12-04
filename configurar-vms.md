@@ -45,6 +45,10 @@ E escolhendo na opção Utilizar um disco rígido virtual existente, coloque o a
 
 E então você terá duas máquinas virtuais no seu Gerenciador do VirtualBox.
 
+Bom, você agora precisa fazer com que as duas máquinas virtuais se reconheçam na rede dentro do Oracle VirtualBox.
+
+
+
 
 
 
