@@ -1,3 +1,26 @@
+<style>
+body {
+  font-family: "Segoe UI", Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #24292f;
+}
+
+h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  margin-top: 1.5em;
+  font-weight: 600;
+}
+
+a {
+  color: #0969da;
+}
+</style>
+
 # Configurar o ambiente Linux
 Primeiramente, você deve ter um gerenciador de máquinas virtuais no seu computador.
 
