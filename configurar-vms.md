@@ -24,5 +24,30 @@ Primeiro, você vai baixar a máquina Kali Linux por meio deste link abaixo.
 https://www.kali.org/get-kali/#kali-virtual-machines
 E escolha o VirtualBox.
 
-Depois na sua pasta Downloads no seu computador, você encontra o arquivo e escolhe na opção de Utilizar um disco rígido virtual existente.
+Depois escolha onde você baixou o arquivo na pasta no seu computador.
+
+Você encontra o arquivo, e escolhe na opção de Utilizar um disco rígido virtual existente.
+
+Pronto a máquina virtual Kali-Linux foi instalada no seu Gerenciador do VirtualBox.
+
+
+Agora devemos fazer o mesmo procedimento para uma segunda máquina virtual que será a nossa ma´quina virtual "cobaia" chamada de Metasploitable. 
+
+Assim testaremos os comandos da ferramenta Medusa nela.
+
+No seu navegador, acesse este link https://sourceforge.net/projects/metasploitable/
+
+Se não existir mais este link,  procure por Metasploitable2 olhe sempre no site da sourgeforge.
+
+Você fará os mesmos procedimentos igual na máquina do Kali-Linux.  
+
+E escolhendo na opção Utilizar um disco rígido virtual existente, coloque o arquivo .vmdk do Metasploitable.
+
+E então você terá duas máquinas virtuais no seu Gerenciador do VirtualBox.
+
+
+
+
+
+
 
