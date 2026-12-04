@@ -3,5 +3,6 @@ Primeiramente, você deve ter um gerenciador de máquinas virtuais no seu comput
 
 Utilizamos a ferramenta do Oracle VirtualBox.
 Acesse este link: https://www.oracle.com/br/virtualization/technologies/vm/downloads/virtualbox-downloads.html
+
 E então escolha a sua plataforma do seu computador que você vai instalar o Gerenciador do VirtualBox, se é Windows, Linux etc.
 
