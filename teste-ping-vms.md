@@ -6,16 +6,27 @@ Nisso parecerá em eth0 que é a sua placa de rede o inet o meu é o IP 192.168.
 
 Observação: O seu IP não necessariamente será igual ao meu, pode ser um outro número IP.
 
+
 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+  
     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    
     inet 127.0.0.1/8 scope host lo
+    
        valid_lft forever preferred_lft forever
+    
     inet6 ::1/128 scope host noprefixroute 
+    
        valid_lft forever preferred_lft forever
+
 2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+
     link/ether 08:00:27:d3:65:aa brd ff:ff:ff:ff:ff:ff
+    
     inet 192.168.56.102/24 brd 192.168.56.255 scope global dynamic noprefixroute eth0
 
 *Restante do comando omitido
+
+
 
 Agora, vá em sua segunda máquina virtual do Metasploitable, 
