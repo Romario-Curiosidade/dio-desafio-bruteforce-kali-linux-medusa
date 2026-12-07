@@ -11,5 +11,5 @@ echo -e "user\nmsfadmin\nadmin\nroot" > users.txt
 Comando echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
 o símbolo > cria um arquivo, e users.txt é o nome do arquivo que será criado.
 
-Agora, faça o mesmo procedimento para criar um arquivo de senhas.
+Agora, faça o mesmo procedimento para criar um arquivo de senhas comuns.
 
