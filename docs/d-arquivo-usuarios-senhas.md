@@ -13,3 +13,4 @@ o símbolo > cria um arquivo, e users.txt é o nome do arquivo que será criado.
 
 Agora, faça o mesmo procedimento para criar um arquivo de senhas comuns.
 
+![Nova máquina virtual](../imagens/i-criacao-arquivo-senhas.png)
