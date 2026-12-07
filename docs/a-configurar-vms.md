@@ -49,11 +49,11 @@ Bom, você agora precisa fazer com que as duas máquinas virtuais se reconheçam
 
 Clique e selecione a máquina virtual que você deseja modificar, vá em Configurações (o desenho da Engrenagem)
 
-![Nova máquina virtual](./imagens/c-nova-maquina-virtual.jpg)
+![Nova máquina virtual](../imagens/c-nova-maquina-virtual.jpg)
 
 Entre na opção Rede, e selecione o opção Placa de rede exclusiva de hospedeiro (host-only)
 
-![Nova máquina virtual](./imagens/d-nova-maquina-virtual.jpg)
+![Nova máquina virtual](../imagens/d-nova-maquina-virtual.jpg)
 
 Faça esse procedimento nas duas máquinas virtuais.
 
