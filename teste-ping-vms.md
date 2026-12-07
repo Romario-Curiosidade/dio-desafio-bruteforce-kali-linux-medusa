@@ -33,3 +33,10 @@ Agora, vá em sua segunda máquina virtual do Metasploitable, e faça o mesmo pr
 
 ![Nova máquina virtual](./imagens/e_ip_metasploitable.png)
 
+Veja o IP em inet é 192.168.56.101/24
+
+
+Agora se deu tudo certo, volte a máquina virtual Kali Linux e faça o comando ping e teste a conectividade.
+
+
+
