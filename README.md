@@ -3,3 +3,6 @@ Um desafio para visualizar e contemplar as técnicas essenciais de cyberseguran�
 
 # Configurar ambiente Linux
 Com a ajuda do Gerenciador VirtualBox para analisar duas máquinas virtuais uma máquina a "Cobaia", e a outra máquina Kali-Linux com a ferramenta Medusa.
+
+# Testar conectividade das máquinas virtuais
+Utilize o comando ip a no prompt e observe, se as máquinas virtuais vão se comunicar entre si.
