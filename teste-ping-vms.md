@@ -44,6 +44,8 @@ O comando ping -c 3 192.168.56.101
 
 Comando ping - teste de conectividade,
 Parâmetro -c 3 - vai testar 3 vezes,
-192.168.56.101 - IP da máquina receptora do pacote que você quer consultar
+192.168.56.101 - IP da máquina receptora do pacote que você quer consultar.
+
+Tem que mostrar 0% packet loss. Se mostrou pronto resolvido essa parte. Senão, verifique cada procedimento desde o começo.
 
 
