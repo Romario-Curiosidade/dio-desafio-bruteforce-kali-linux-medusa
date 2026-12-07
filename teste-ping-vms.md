@@ -31,3 +31,5 @@ Observação: O seu IP não necessariamente será igual ao meu, pode ser um outr
 
 Agora, vá em sua segunda máquina virtual do Metasploitable, e faça o mesmo procedimento.
 
+![Nova máquina virtual](./imagens/e_ip_metasploitable.png)
+
