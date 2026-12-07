@@ -5,5 +5,5 @@ Ambas fazem parte das fases iniciais de um ataque ou auditoria, ocorrendo logo a
 
 Vamos utilizar o programa Nmap que está já instalado na máquina virtual do Kali Linux.
 
-
+![Nova máquina virtual](./imagens/g-varredura-nmap.png)
 
