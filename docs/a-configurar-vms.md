@@ -15,7 +15,7 @@ Você fornece um nome de preferência para a sua máquina virtual no campo VM Na
 
 Depois clique em Specify Virtual Hard Disk
 
-![Nova máquina virtual](./imagens/b-nova-maquina-virtual.jpg)
+![Nova máquina virtual](../imagens/b-nova-maquina-virtual.jpg)
 
 Aqui você vai escolher a opção Utilizar um disco rígido virtual existente.
 
