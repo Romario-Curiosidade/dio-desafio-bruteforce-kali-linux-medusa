@@ -19,3 +19,5 @@ echo -e "123456\npassword\nqwerty\nmsfadmin" > pass.txt
 
 Comando echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
 o símbolo > cria um arquivo, e pass.txt é o nome do arquivo que será criado.
+
+A partir do arquivo de usuários comuns e do arquivo de senhas comuns podemos utilizar a ferramenta Medusa para enumeração da rede.
