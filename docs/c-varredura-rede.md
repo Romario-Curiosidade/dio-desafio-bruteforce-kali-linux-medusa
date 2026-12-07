@@ -5,7 +5,7 @@ Ambas fazem parte das fases iniciais de um ataque ou auditoria, ocorrendo logo a
 
 Vamos utilizar o programa Nmap que está já instalado na máquina virtual do Kali Linux.
 
-![Nova máquina virtual](./imagens/g-varredura-nmap.png)
+![Nova máquina virtual](../imagens/g-varredura-nmap.png)
 
 O Nmap (Network Mapper) é um software gratuito e de código aberto criado por Gordon Lyon ("Fyodor") para exploração de redes, mapeamento de dispositivos e auditoria de segurança.
 
