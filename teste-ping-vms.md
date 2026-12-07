@@ -40,5 +40,10 @@ Agora se deu tudo certo, volte a máquina virtual Kali Linux e faça o comando p
 
 ![Nova máquina virtual](./imagens/f_ip_comando_ping.png)
 
+O comando ping -c 3 192.168.56.101
+
+Comando ping - teste de conectividade,
+Parâmetro -c 3 - vai testar 3 vezes,
+192.168.56.101 - IP da máquina receptora do pacote que você quer consultar
 
 
