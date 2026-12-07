@@ -6,3 +6,6 @@ Com a ajuda do Gerenciador VirtualBox para analisar duas máquinas virtuais uma 
 
 # Testar conectividade das máquinas virtuais
 Utilize o comando ip a no prompt e observe, se as máquinas virtuais vão se comunicar entre si.
+
+# Varredura de Rede com o software Nmap
+Utilize o Nmap para verificar se há as portas abertas em um computador
