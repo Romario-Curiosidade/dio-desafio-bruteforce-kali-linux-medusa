@@ -1,4 +1,4 @@
-# Testar conectividde das máquinas virtuais
+# Testar conectividade das máquinas virtuais
 
 No prompt de comando da máquina do Kali Linux, execute o comando ip a
 
