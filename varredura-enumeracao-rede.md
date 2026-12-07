@@ -7,3 +7,5 @@ Vamos utilizar o programa Nmap que está já instalado na máquina virtual do Ka
 
 ![Nova máquina virtual](./imagens/g-varredura-nmap.png)
 
+O Nmap (Network Mapper) é um software gratuito e de código aberto criado por Gordon Lyon ("Fyodor") para exploração de redes, mapeamento de dispositivos e auditoria de segurança.
+
