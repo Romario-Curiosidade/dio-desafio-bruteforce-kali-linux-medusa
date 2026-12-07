@@ -2,7 +2,7 @@
 
 Bom, primeiramente vamos popular os arquivos com alguns usuários comuns.
 
-Utilize o comando no Linux Echo para escrever em um arquivo diretamente.
+Utilize o comando no Linux chamado echo para criar e escrever em um arquivo de texto diretamente.
 
 ![Nova máquina virtual](../imagens/h-criacao-arquivo-usuario.png)
 
