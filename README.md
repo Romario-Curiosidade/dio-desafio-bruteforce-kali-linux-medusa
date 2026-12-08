@@ -1,4 +1,4 @@
-# Dio Desafio de Brute Force com Kali Linux e Medusa
+## [Dio Desafio de Brute Force com Kali Linux e Medusa](./docs/a-configurar-vms.md)
 Um desafio para visualizar e contemplar as técnicas essenciais de cybersegurança no Kali Linux, e operando os testes em uma máquina linux chamada Metasploitable 2.
 
 # Configurar ambiente Linux
