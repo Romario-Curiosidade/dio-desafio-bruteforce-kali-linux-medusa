@@ -31,8 +31,7 @@ Observação: O seu IP não necessariamente será igual ao meu, pode ser um outr
 >   
 >   inet 192.168.56.102/24 brd 192.168.56.255 scope global dynamic noprefixroute eth0
 > ```
-      </strong>
-    </td>
+   
   </tr>
 </table>
 
