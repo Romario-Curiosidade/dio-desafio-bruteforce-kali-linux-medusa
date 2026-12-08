@@ -11,6 +11,6 @@ O Nmap (Network Mapper) é um software gratuito e de código aberto criado por G
 
 Como vemos as portas citadas 21, 22, 80, 445, 139 estão abertas, essa é a varredura. Você somente verifica mexendo nas maçanetas das portas se está aberta ou fechada.
 
-Comando nmap -sV -p 21,22,80,445,139 192.168.56.101
+<strong>Comando nmap -sV -p 21,22,80,445,139 192.168.56.101</strong>
 
 nmap -varredura de rede, parâmetro -sV (Version detection) mostra a versão do programa, algo importante para descobrir vulnerabilidades, 192.168.56.101 é o IP do alvo a ser analisado.
