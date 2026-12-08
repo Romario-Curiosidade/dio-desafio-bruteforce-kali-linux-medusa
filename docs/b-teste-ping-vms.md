@@ -21,16 +21,17 @@ Observação: O seu IP não necessariamente será igual ao meu, pode ser um outr
     inet6 ::1/128 scope host noprefixroute 
     
        valid_lft forever preferred_lft forever
-       </strong>
-    </td>
-  </tr>
-</table>
+       
 
 2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
 
     link/ether 08:00:27:d3:65:aa brd ff:ff:ff:ff:ff:ff
     
     inet 192.168.56.102/24 brd 192.168.56.255 scope global dynamic noprefixroute eth0
+      </strong>
+    </td>
+  </tr>
+</table>
 
 *Restante do comando omitido
 
