@@ -10,6 +10,7 @@ Observação: O seu IP não necessariamente será igual ao meu, pode ser um outr
   <tr>
     <td width="900" bgcolor="#f3f4f6">
       <strong>
+        '''text
 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
   
     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
@@ -28,7 +29,7 @@ Observação: O seu IP não necessariamente será igual ao meu, pode ser um outr
     link/ether 08:00:27:d3:65:aa brd ff:ff:ff:ff:ff:ff
     
     inet 192.168.56.102/24 brd 192.168.56.255 scope global dynamic noprefixroute eth0
-      
+      '''
       </strong>
     </td>
   </tr>
