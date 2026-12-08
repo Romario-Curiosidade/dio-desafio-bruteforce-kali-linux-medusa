@@ -6,7 +6,7 @@ Utilize o comando no Linux chamado echo para criar e escrever em um arquivo de t
 
 ![Nova máquina virtual](../imagens/h-criacao-arquivo-usuario.png)
 
-echo -e "user\nmsfadmin\nadmin\nroot" > users.txt
+<strong>echo -e "user\nmsfadmin\nadmin\nroot" > users.txt</strong>
 
 Comando echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
 o símbolo > cria um arquivo, e users.txt é o nome do arquivo que será criado.
@@ -15,7 +15,7 @@ Agora, faça o mesmo procedimento para criar um arquivo de senhas comuns.
 
 ![Nova máquina virtual](../imagens/i-criacao-arquivo-senhas.png)
 
-echo -e "123456\npassword\nqwerty\nmsfadmin" > pass.txt
+<strong>echo -e "123456\npassword\nqwerty\nmsfadmin" > pass.txt</strong>
 
 Comando echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
 o símbolo > cria um arquivo, e pass.txt é o nome do arquivo que será criado.
