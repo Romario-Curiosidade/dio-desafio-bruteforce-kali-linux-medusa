@@ -50,7 +50,7 @@ Agora se deu tudo certo, volte a máquina virtual Kali Linux e faça o comando p
 
 ![Nova máquina virtual](../imagens/f-ip-comando-ping.png)
 
-O comando ping -c 3 192.168.56.101
+<strong>O comando ping -c 3 192.168.56.101</strong>
 
 Comando ping - teste de conectividade,
 Parâmetro -c 3 - vai testar 3 vezes,
