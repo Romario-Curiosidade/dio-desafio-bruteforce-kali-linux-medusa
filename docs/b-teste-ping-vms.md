@@ -28,6 +28,7 @@ Observação: O seu IP não necessariamente será igual ao meu, pode ser um outr
     link/ether 08:00:27:d3:65:aa brd ff:ff:ff:ff:ff:ff
     
     inet 192.168.56.102/24 brd 192.168.56.255 scope global dynamic noprefixroute eth0
+      
       </strong>
     </td>
   </tr>
