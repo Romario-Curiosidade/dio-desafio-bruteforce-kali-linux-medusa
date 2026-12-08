@@ -1,14 +1,14 @@
-## [Dio Desafio de Brute Force com Kali Linux e Medusa](./docs/a-configurar-vms.md)
+# Dio Desafio de Brute Force com Kali Linux e Medusa
 Um desafio para visualizar e contemplar as técnicas essenciais de cybersegurança no Kali Linux, e operando os testes em uma máquina linux chamada Metasploitable 2.
 
-# Configurar ambiente Linux
+## [Configurar ambiente Linux](./docs/a-configurar-vms.md)
 Com a ajuda do Gerenciador VirtualBox para analisar duas máquinas virtuais uma máquina a "Cobaia", e a outra máquina Kali-Linux com a ferramenta Medusa.
 
-# Testar conectividade das máquinas virtuais
+## [Testar conectividade das máquinas virtuais](./docs/b-teste-ping-vms.md)
 Utilize o comando ip a no prompt e observe, se as máquinas virtuais vão se comunicar entre si.
 
-# Varredura de Rede com o software Nmap
+## [Varredura de Rede com o software Nmap](./docs/c-varredura-rede.md)
 Utilize o Nmap para verificar se há as portas abertas em um computador
 
-# Arquivo de Usuários e Senhas Comuns para a ferramenta Medusa
+## [Arquivo de Usuários e Senhas Comuns para a ferramenta Medusa](./docs/d-arquivo-usuarios-senhas.md)
 Os arquivos tanto de usuários quanto de senhas são necessários para a ferramenta Medusa
