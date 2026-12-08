@@ -21,7 +21,7 @@ Observação: O seu IP não necessariamente será igual ao meu, pode ser um outr
     inet6 ::1/128 scope host noprefixroute 
     
        valid_lft forever preferred_lft forever
-       
+      
 
 2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
 
