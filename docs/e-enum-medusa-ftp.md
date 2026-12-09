@@ -19,4 +19,4 @@ Agora, vamos ver o resultado desse comando.
 
 Bom, o teste final é verificar se podemos acessar o FTP com esse usuário e senha encontrados no computador alvo.
 
-
+![Nova máquina virtual](../imagens/j-enum-medusa-ftp-teste-final.png)
