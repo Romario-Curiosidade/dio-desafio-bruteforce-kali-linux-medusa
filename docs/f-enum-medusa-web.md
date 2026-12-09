@@ -13,3 +13,7 @@ O endereço URL no meu caso é <em>http://192.168.56.101/dvwa/login.php</em>, co
 Depois, clique no botão com desenho de 3 traços no canto superior direito chamado Open Application Menu.
 
 ![Nova máquina virtual](../imagens/k-site-dvwa-application-menu.png)
+
+Clique na lista em More Tools
+
+![Nova máquina virtual](../imagens/k-site-dvwa-more-tools.png)
