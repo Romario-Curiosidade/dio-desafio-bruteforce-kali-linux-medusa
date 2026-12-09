@@ -16,3 +16,7 @@ Agora, vamos ver o resultado desse comando.
 ![Nova máquina virtual](../imagens/j-enum-medusa-ftp-resultado.png)
 
 <em>Observe que na tentativa de teste quando a Medusa, não encontra nada no início da frase é citado</em> <strong>ACCOUNT CHECK</strong><em>, quando o login e senha funciona e a combinação é aceita, a Medusa declara </em><strong>ACCOUNT FOUND (ENCONTRADO)</strong><em> e no final da frase a palavra </em><strong>[SUCCESS]</strong> <em>aparece</em><em>. Portanto, o login é msfadmin e senha é msfadmin do alvo IP 192.168.56.101.</em> 
+
+Bom, o teste final é verificar se podemos acessar o FTP com esse usuário e senha encontrados.
+
+
