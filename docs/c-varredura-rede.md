@@ -13,4 +13,4 @@ Como vemos as portas citadas 21, 22, 80, 445, 139 estão abertas, essa é a varr
 
 <strong>nmap -sV -p 21,22,80,445,139 192.168.56.101</strong>
 
-<em>Comando: nmap -varredura de rede, parâmetro -sV (Version detection) mostra a versão do programa, algo importante para descobrir vulnerabilidades, 192.168.56.101 é o IP do alvo a ser analisado.</em>
+<em>Comando: nmap - varredura de rede, parâmetro -sV (Version detection) mostra a versão do programa, algo importante para descobrir vulnerabilidades, 192.168.56.101 é o IP do alvo a ser analisado.</em>
