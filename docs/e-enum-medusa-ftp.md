@@ -15,4 +15,4 @@ Agora, vamos ver o resultado desse comando.
 
 ![Nova máquina virtual](../imagens/j-enum-medusa-ftp-resultado.png)
 
-<em>Observe que na tentativa de teste quando a Medusa, não encontra nada no início da frase é citado</em> ACCOUNT CHECK<em>, quando o login e senha funciona a Medusa declara </em>ACCOUNT FOUND (ENCONTRADO)<em>. Portanto, o login é msfadmin e senha é msfadmin do alvo IP 192.168.56.101.</em> 
+<em>Observe que na tentativa de teste quando a Medusa, não encontra nada no início da frase é citado</em> <strong>ACCOUNT CHECK</strong><em>, quando o login e senha funciona a Medusa declara </em><strong>ACCOUNT FOUND (ENCONTRADO)</strong><em>. Portanto, o login é msfadmin e senha é msfadmin do alvo IP 192.168.56.101.</em> 
