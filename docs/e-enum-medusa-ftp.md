@@ -7,5 +7,5 @@ A ferramenta Medusa vai fazer tentativas com todas as probabilidades de login e 
 Quanto mais logins e senhas tiverem nos arquivos, mais tentativas de Brute Force a Medusa fará.
 
 ![Nova máquina virtual](../imagens/j-enum-medusa-ftp.png)
-
+<strong>Comando: medusa -h 192.168.56.101 -U users.txt -P pass.txt -M ftp -t 6</strong>, <em>a ferramenta medusa para fazer o Brute Force, o parâmetro -h que será o IP alvo do ataque, parâmetro -U para colocar o campo de usuários, no caso o arquivo texto users.txt que contém alguns nomes comuns de login, parâmetro -P  para colocar o campo de senha, no caso o arquivo texto pass.txt que contém algumas senhas comuns, o parâmetro -M é o Método ou serviço que será observado, no caso o serviço FTP e o parâmetro -t é os threads que são os processos ao mesmo tempo que executarão essa tarefa. Assim dando velocidade a pesquisa.</em>
 
