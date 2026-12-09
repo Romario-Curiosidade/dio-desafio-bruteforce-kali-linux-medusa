@@ -13,3 +13,5 @@ Quanto mais logins e senhas tiverem nos arquivos, mais tentativas de Brute Force
 
 Agora, vamos ver o resultado desse comando.
 
+![Nova máquina virtual](../imagens/j-enum-medusa-ftp-resultado.png)
+
