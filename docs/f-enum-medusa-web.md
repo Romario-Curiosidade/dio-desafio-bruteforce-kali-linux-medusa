@@ -21,3 +21,7 @@ Clique na lista em More tools.
 Então, clique em Web Developer Tools.
 
 ![Nova máquina virtual](../imagens/k-site-dvwa-web-develop.png)
+
+Agora, Clique em Network, e teste o formulário, eu utilizei no campo Username, a palavra teste, e o campo Password, a palavra teste e cliquei no botão Login do formulário.
+
+![Nova máquina virtual](../imagens/k-site-dvwa-teste.png)
