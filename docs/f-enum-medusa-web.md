@@ -14,10 +14,10 @@ Depois, clique no botão com desenho de 3 traços no canto superior direito cham
 
 ![Nova máquina virtual](../imagens/k-site-dvwa-application-menu.png)
 
-Clique na lista em More tools
+Clique na lista em More tools.
 
 ![Nova máquina virtual](../imagens/k-site-dvwa-more-tools.png)
 
-Então, 
+Então, clique em Web Developer Tools.
 
 ![Nova máquina virtual](../imagens/k-site-dvwa-web-develop.png)
