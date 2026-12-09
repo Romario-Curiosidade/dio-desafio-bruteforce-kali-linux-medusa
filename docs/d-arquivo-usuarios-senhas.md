@@ -8,7 +8,7 @@ Utilize o comando no Linux chamado echo para criar e escrever em um arquivo de t
 
 <strong>echo -e "user\nmsfadmin\nadmin\nroot" > users.txt</strong>
 
-<em>Comando echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
+<em>Comando: echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
 o símbolo > cria um arquivo, e users.txt é o nome do arquivo que será criado.</em>
 
 Agora, faça o mesmo procedimento para criar um arquivo de senhas comuns.
@@ -17,7 +17,7 @@ Agora, faça o mesmo procedimento para criar um arquivo de senhas comuns.
 
 <strong>echo -e "123456\npassword\nqwerty\nmsfadmin" > pass.txt</strong>
 
-<em>Comando echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
+<em>Comando: echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
 o símbolo > cria um arquivo, e pass.txt é o nome do arquivo que será criado.</em>
 
 A partir do arquivo de usuários comuns e do arquivo de senhas comuns podemos utilizar a ferramenta Medusa para enumeração da rede.
