@@ -6,6 +6,6 @@ A ferramenta Medusa vai fazer tentativas com todas as probabilidades de login e 
 
 Quanto mais logins e senhas tiverem nos arquivos, mais tentativas de Brute Force a Medusa fará.
 
-
+![Nova máquina virtual](../imagens/j-enum-medusa-ftp.png)
 
 
