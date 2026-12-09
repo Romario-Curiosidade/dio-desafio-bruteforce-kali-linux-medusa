@@ -14,4 +14,4 @@ Utilize o Nmap para verificar se há as portas abertas em um computador.
 Os arquivos tanto de usuários quanto de senhas são necessários para a ferramenta Medusa.
 
 # Enumeração de Rede com a Ferramenta Medusa no serviço FTP
-Enumeração de Rede para encontrar vulnerabilidade em login e senha no serviço FTP.
+A enumeração de Rede para encontrar vulnerabilidade em login e senha no serviço FTP.
