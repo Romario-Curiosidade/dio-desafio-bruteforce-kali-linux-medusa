@@ -15,3 +15,4 @@ Agora, vamos ver o resultado desse comando.
 
 ![Nova máquina virtual](../imagens/j-enum-medusa-ftp-resultado.png)
 
+Observe que na tentativa de teste quando a Medusa, não encontra nada.
