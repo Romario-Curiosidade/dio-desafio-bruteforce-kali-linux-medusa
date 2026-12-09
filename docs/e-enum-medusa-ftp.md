@@ -21,4 +21,4 @@ Bom, o teste final é verificar se podemos acessar o FTP com esse usuário e sen
 
 ![Nova máquina virtual](../imagens/j-enum-medusa-ftp-teste-final.png)
 
-<em>Pronto confirmado com o acesso ao FTP.</em>
+<em>Pronto confirmado com o acesso ao FTP.<strong> Login Successful</strong></em>
