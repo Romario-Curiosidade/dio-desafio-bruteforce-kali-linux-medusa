@@ -25,3 +25,10 @@ Então, clique em Web Developer Tools.
 Agora, Clique em Network, e teste o formulário, eu utilizei no campo Username, a palavra teste, e o campo Password, a palavra teste e cliquei no botão Login do formulário.
 
 ![Nova máquina virtual](../imagens/k-site-dvwa-teste.png)
+
+Depois disso, clique na primeira linha que tem um POST na tabela, e clique na palavra Request que está do lado direito da tela. Veja no print abaixo.
+
+![Nova máquina virtual](../imagens/k-site-dvwa-post-request.png)
+
+
+
