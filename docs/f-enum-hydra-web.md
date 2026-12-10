@@ -8,7 +8,7 @@ O Passo-a-Passo para entender o que fazer.
 
 O endereço URL no meu caso é <em>http://192.168.56.101/dvwa/login.php</em>, coloque o IP correspondente da sua máquina virtual do Metasploitable.
 
-![Nova máquina virtual](../imagens/k-site-dvwa.png)
+![Nova máquina virtual](../imagens/k-site-dvwa.png)<br>
 
 Depois, clique no botão com desenho de 3 traços no canto superior direito chamado Open Application Menu.
 
