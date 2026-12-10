@@ -40,3 +40,7 @@ Bom, crie um arquivo com os usuários encontrados o nome que eu usei foi smb_use
 
 <em>Comando: echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
 o símbolo > cria um arquivo, e smb_users.txt é o nome do arquivo que será criado.</em>
+
+<br><br>
+
+![Nova máquina virtual](../imagens/m-enum-smb-senhas-spray.png)
