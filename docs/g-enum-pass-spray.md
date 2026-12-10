@@ -4,6 +4,6 @@
 
 Nessa didática, o cenário é o seguinte você já conseguiu um acesso externo por meio de phishing, ou interno a uma máquina de uma empresa, e você encontra um servidor SMB vulnerável. Após isso, você deve fazer o processo de enumeração que é descobrir quais logins existem, você não sabe os logins da empresa e com o processo de enumeração, você não vai buscar qualquer login aleatório, será um login certo que já existe.</p>
 
-Portanto, utilize o comando enum4linux -a 192.168.56.101 | tee enum4_output.txt
+Portanto, utilize o comando <strong>enum4linux -a 192.168.56.101 | tee enum4_output.txt</strong>
 
 
