@@ -25,3 +25,6 @@ O comando Less pergunta se queremos ver mesmo o arquivo, porque ele encontrou ca
 
 <br><br>
 
+![Nova máquina virtual](../imagens/m-enum-smb-resultado.png)
+
+
