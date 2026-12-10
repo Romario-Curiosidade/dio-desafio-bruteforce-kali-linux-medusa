@@ -18,7 +18,10 @@ Agora, com o comando <strong>less enum4_output.txt</strong>
 ![Nova máquina virtual](../imagens/m-enum-smb-arquivo.png)
 
 <em>O comando less exibe arquivos de texto ou saídas de comandos no terminal de forma paginada, permitindo rolar para cima e para baixo sem carregar o arquivo inteiro na memória.</em>
-<br>
-<br>
+<br><br>
+
 O comando Less pergunta se queremos ver mesmo o arquivo, porque ele encontrou caracteres que podem identificar um arquivo como binário. <strong>Apenas coloque Y.</strong>
 ![Nova máquina virtual](../imagens/m-enum-smb-arquivo-a.png)
+
+<br><br>
+
