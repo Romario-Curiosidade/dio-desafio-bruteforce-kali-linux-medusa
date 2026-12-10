@@ -36,5 +36,5 @@ Isso que fizemos mostra a entrada e saída de variáveis e valores. Em Form data
 
 <strong>hydra -L users.txt -P pass.txt 192.168.56.101 http-post-form "/dvwa/login.php:username=^USER^&password=^PASS^&Login=Login:F=Login failed"</strong>
 
-<em>Comando: Hydra, a ferramenta para o brute force, o parâmetro -L é uma lista de usuários, o parâmetro -P lista de senhas, 192.168.56.101 é o IP do alvo, http-post-form é que um tipo de requisição de formulário web HTTP, ^USER^ e ^PASS^ são marcadores onde a Hydra injeta o usuário e cada senha da wordlist.</em>
+<em>Comando: Hydra, a ferramenta para o brute force, o parâmetro -L é uma lista de usuários, o parâmetro -P lista de senhas, 192.168.56.101 é o IP do alvo, http-post-form é que um tipo de requisição de formulário web HTTP, /dvwa/login.php é o caminho da página PHP, ^USER^ e ^PASS^ são marcadores onde a Hydra injeta o usuário e cada senha da wordlist, e o Login failed é a frase de resposta do site quando não há combinação de palavras da wordlist, se não aparecer essa frase, a ferramenta Hydra vai entender que o login de usuário e a senha funcionou no formulário Web. </em>
 
