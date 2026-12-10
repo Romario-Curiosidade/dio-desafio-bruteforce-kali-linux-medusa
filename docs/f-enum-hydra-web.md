@@ -30,7 +30,7 @@ Depois disso, clique na primeira linha que tem um POST na tabela, e clique na pa
 
 ![Nova máquina virtual](../imagens/k-site-dvwa-post-request.png)
 
-<p style="text-align: justify;">Isso que fizemos mostra a entrada e saída de variáveis e valores. Em Form data, as variáveis <strong>username</strong>, <strong>password</strong> e <strong>Login</strong> são usadas nesse site uma informação bem importante para utilizar na ferramenta Hydra, e o site fornece a confirmação de failed na tela do formulário, quer dizer que enquanto estiver sem combinar login e senha, a resposta será failed.</p> 
+<p style="text-align: justify;">Isso que fizemos mostra a entrada e saída de variáveis e valores. Em Form data, as variáveis <strong>username</strong>, <strong>password</strong> e <strong>Login</strong> são usadas nesse site uma informação bem importante para utilizar na ferramenta Hydra, e o site fornece a confirmação de failed na tela do formulário, quer dizer que enquanto estiver sem combinar login e senha, a resposta será failed.</p><br> 
 
 
 ![Nova máquina virtual](../imagens/l-enum-dvwa-hydra.png)
