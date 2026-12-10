@@ -31,7 +31,7 @@ Esse é o resultado mais valioso nesse arquivo enum4_output.txt, pois encontramo
 
 <br><br>
 
-Bom,
+Bom, crie um arquivo com os usuários encontrados o nome que eu usei foi smb_users.txt
 
 ![Nova máquina virtual](../imagens/m-enum-smb-smbusers.png)
 
