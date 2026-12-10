@@ -51,7 +51,7 @@ Clique e selecione a máquina virtual que você deseja modificar, vá em Configu
 
 ![Nova máquina virtual](../imagens/c-nova-maquina-virtual.jpg)
 
-Entre na opção Rede, e selecione o opção Placa de rede exclusiva de hospedeiro (host-only)
+<br>Entre na opção Rede, e selecione o opção Placa de rede exclusiva de hospedeiro (host-only)
 
 ![Nova máquina virtual](../imagens/d-nova-maquina-virtual.jpg)
 
