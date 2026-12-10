@@ -32,6 +32,7 @@ Depois disso, clique na primeira linha que tem um POST na tabela, e clique na pa
 
 Isso que fizemos mostra a entrada e saída de variáveis e valores. Em Form data, as variáveis <strong>username</strong>, <strong>password</strong> e <strong>Login</strong> são usadas nesse site uma informação bem importante para utilizar na ferramenta Hydra, e o site fornece a confirmação de failed na tela do formulário, quer dizer que enquanto estiver sem combinar login e senha, a resposta será failed. 
 
+
 ![Nova máquina virtual](../imagens/l-enum-dvwa-hydra.png)
 
 <strong>hydra -L users.txt -P pass.txt 192.168.56.101 http-post-form "/dvwa/login.php:username=^USER^&password=^PASS^&Login=Login:F=Login failed"</strong>
