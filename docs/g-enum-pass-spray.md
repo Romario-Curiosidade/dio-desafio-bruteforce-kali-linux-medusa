@@ -33,6 +33,6 @@ Esse é o resultado mais valioso nesse arquivo enum4_output.txt, pois encontramo
 
 Bom,
 
-![Nova máquina virtual](../imagens/m-enum-smb-resultado.png)
+![Nova máquina virtual](../imagens/m-enum-smb-smbusers.png)
 
 
