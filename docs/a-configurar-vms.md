@@ -13,7 +13,7 @@ Com o VirtualBox instalado na sua máquina, entre em Novo.
 
 Você fornece um nome de preferência para a sua máquina virtual no campo VM Name. 
 
-Depois clique em Specify Virtual Hard Disk
+<br>Depois clique em Specify Virtual Hard Disk
 
 ![Nova máquina virtual](../imagens/b-nova-maquina-virtual.jpg)
 
