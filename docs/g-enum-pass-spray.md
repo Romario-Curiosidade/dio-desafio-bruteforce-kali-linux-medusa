@@ -26,7 +26,6 @@ O comando Less pergunta se queremos ver mesmo o arquivo, porque ele encontrou ca
 <br><br>
 
 Esse é o resultado mais valioso nesse arquivo enum4_output.txt, pois encontramos os logins de usuários do servidor SMB.
-
 ![Nova máquina virtual](../imagens/m-enum-smb-resultado.png)
 
 
