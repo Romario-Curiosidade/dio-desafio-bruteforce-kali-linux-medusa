@@ -9,13 +9,13 @@ Quanto mais logins e senhas tiverem nos arquivos, mais tentativas de Brute Force
 ![Nova máquina virtual](../imagens/j-enum-medusa-ftp.png)
 <strong>medusa -h 192.168.56.101 -U users.txt -P pass.txt -M ftp -t 6</strong>
 
-<em>Comando: A ferramenta medusa para fazer o Brute Force, o parâmetro -h que será o IP alvo do ataque, parâmetro -U para colocar o campo de usuários, no caso o arquivo texto users.txt que contém alguns nomes comuns de login, parâmetro -P  para colocar o campo de senha, no caso o arquivo texto pass.txt que contém algumas senhas comuns, o parâmetro -M é o Método ou serviço que será observado, no caso o serviço FTP e o parâmetro -t é os threads que são os processos ao mesmo tempo que executarão essa tarefa. Assim dando velocidade a pesquisa.</em>
+<p style="text-align: justify;"><em>Comando: A ferramenta medusa para fazer o Brute Force, o parâmetro -h que será o IP alvo do ataque, parâmetro -U para colocar o campo de usuários, no caso o arquivo texto users.txt que contém alguns nomes comuns de login, parâmetro -P  para colocar o campo de senha, no caso o arquivo texto pass.txt que contém algumas senhas comuns, o parâmetro -M é o Método ou serviço que será observado, no caso o serviço FTP e o parâmetro -t é os threads que são os processos ao mesmo tempo que executarão essa tarefa. Assim dando velocidade a pesquisa.</em></p>
 
 Agora, vamos ver o resultado desse comando.
 
 ![Nova máquina virtual](../imagens/j-enum-medusa-ftp-resultado.png)
 
-<em>Observe que na tentativa de teste quando a Medusa, não encontra nada no início da frase é citado</em> <strong>ACCOUNT CHECK</strong><em>, quando o login e senha funciona e a combinação é aceita, a Medusa declara </em><strong>ACCOUNT FOUND (ENCONTRADO)</strong><em> e no final da frase a palavra </em><strong>[SUCCESS]</strong> <em>aparece</em><em>. Portanto, o login é msfadmin e senha é msfadmin do alvo IP 192.168.56.101.</em> 
+<p style="text-align: justify;"><em>Observe que na tentativa de teste quando a Medusa, não encontra nada no início da frase é citado</em> <strong>ACCOUNT CHECK</strong><em>, quando o login e senha funciona e a combinação é aceita, a Medusa declara </em><strong>ACCOUNT FOUND (ENCONTRADO)</strong><em> e no final da frase a palavra </em><strong>[SUCCESS]</strong> <em>aparece</em><em>. Portanto, o login é msfadmin e senha é msfadmin do alvo IP 192.168.56.101.</em></p> 
 
 Bom, o teste final é verificar se podemos acessar o FTP com esse usuário e senha encontrados no computador alvo.
 
