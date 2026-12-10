@@ -7,3 +7,6 @@ Nessa didática, o cenário é o seguinte você já conseguiu um acesso externo 
 Portanto, utilize o comando <strong>enum4linux -a 192.168.56.101 | tee enum4_output.txt</strong>
 
 ![Nova máquina virtual](../imagens/m-enum-smb.png)
+
+<p style="text-align: justify;"><em>O comando enum4linux -a executa uma enumeração completa e automatizada de informações em sistemas Windows e Samba através dos protocolos SMB (Server Message Block) e RPC. Muito utilizado no Kali Linux durante testes de invasão (pentests), o parâmetro -a (de all) agrupa todas as opções simples de varredura em um único comando, o pipe (|) no Linux pega a saída padrão (stdout) de um comando e a envia direto como entrada padrão (stdin) do próximo comando, permitindo encadear vários processos sem criar arquivos temporários, e o comando tee no Linux lê a entrada padrão (stdin) e envia o mesmo conteúdo para a saída padrão (stdout, geralmente o terminal) e para um ou mais arquivos ao mesmo tempo. O nome vem da conexão em formato de "T", dividindo o fluxo de dados sem interromper o que aparece na tela.</em></p>
+
