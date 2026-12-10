@@ -19,5 +19,6 @@ Agora, com o comando <strong>less enum4_output.txt</strong>
 
 <em>O comando less exibe arquivos de texto ou saídas de comandos no terminal de forma paginada, permitindo rolar para cima e para baixo sem carregar o arquivo inteiro na memória.</em>
 <br>
+<br>
 
 ![Nova máquina virtual](../imagens/m-enum-smb-arquivo-a.png)
