@@ -7,7 +7,7 @@ Acesse este link: https://www.oracle.com/br/virtualization/technologies/vm/downl
 
 E então escolha a sua plataforma do seu computador que você vai instalar o Gerenciador do VirtualBox, se é Windows, Linux etc.
 
-Com o VirtualBox instalado na sua máquina, entre em Novo.
+<br>Com o VirtualBox instalado na sua máquina, entre em Novo.
 
 ![Nova máquina virtual](../imagens/a-nova-maquina-virtual.jpg)
 
