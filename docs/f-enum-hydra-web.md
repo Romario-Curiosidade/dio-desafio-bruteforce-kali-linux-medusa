@@ -26,7 +26,7 @@ Agora, Clique em Network, e teste o formulário, eu utilizei no campo Username, 
 
 ![Nova máquina virtual](../imagens/k-site-dvwa-teste.png)
 
-Depois disso, clique na primeira linha que tem um POST na tabela, e clique na palavra Request que está do lado direito da tela. Veja no print abaixo.
+<br>Depois disso, clique na primeira linha que tem um POST na tabela, e clique na palavra Request que está do lado direito da tela. Veja no print abaixo.
 
 ![Nova máquina virtual](../imagens/k-site-dvwa-post-request.png)
 
