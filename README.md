@@ -18,3 +18,6 @@ A enumeração de Rede para encontrar vulnerabilidade em login e senha no servi�
 
 ## [Ataque de Brute Force em Formulário Web pela Ferramenta Hydra](./docs/f-enum-hydra-web.md)
 Buscar vulnerabilidades em formulário web da máquina virtual de teste Metasploitable.
+
+# A Técnica de Ataque Password Spraying e como utilizar em cima do serviço SMB
+A técnica silenciosa Password Spraying para a obtenção de credenciais de acesso.
