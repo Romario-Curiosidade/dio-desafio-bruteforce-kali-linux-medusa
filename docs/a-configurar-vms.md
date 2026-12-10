@@ -19,7 +19,7 @@ Você fornece um nome de preferência para a sua máquina virtual no campo VM Na
 
 Aqui você vai escolher a opção Utilizar um disco rígido virtual existente.
 
-Primeiro, você vai baixar a máquina Kali Linux por meio deste link abaixo.
+<br><br>Primeiro, você vai baixar a máquina Kali Linux por meio deste link abaixo.
 
 https://www.kali.org/get-kali/#kali-virtual-machines
 E escolha o VirtualBox.
