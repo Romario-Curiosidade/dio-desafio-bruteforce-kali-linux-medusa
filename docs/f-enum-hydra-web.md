@@ -34,6 +34,6 @@ Isso que fizemos mostra a entrada e saída de variáveis e valores. Em Form data
 
 ![Nova máquina virtual](../imagens/l-enum-dvwa-hydra.png)
 
-<strong>hydra -L usuarios.txt -P pass.txt 192.168.56.101 http-post-form "/dvwa/login.php:username=^USER^&password=^PASS^&Login=Login:F=Login failed"</strong>
+<strong>hydra -L users.txt -P pass.txt 192.168.56.101 http-post-form "/dvwa/login.php:username=^USER^&password=^PASS^&Login=Login:F=Login failed"</strong>
 
 
