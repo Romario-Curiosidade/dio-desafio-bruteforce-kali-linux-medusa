@@ -29,4 +29,10 @@ Esse é o resultado mais valioso nesse arquivo enum4_output.txt, pois encontramo
 
 ![Nova máquina virtual](../imagens/m-enum-smb-resultado.png)
 
+<br><br>
+
+Bom,
+
+![Nova máquina virtual](../imagens/m-enum-smb-resultado.png)
+
 
