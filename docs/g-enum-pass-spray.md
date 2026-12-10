@@ -36,4 +36,7 @@ Bom, crie um arquivo com os usuários encontrados o nome que eu usei foi smb_use
 
 ![Nova máquina virtual](../imagens/m-enum-smb-smbusers.png)
 
+<strong>echo -e "user\ngames\nnobody\nbind\nproxy\nsyslog\nwww-data\nroot\nnews\npostgres\nbin\nmail\ndistccd\nproftpd\ndhcp\ndaemon\nsshd\nman\nlp\nmysql\ngnats\nlibuuid\nbackup\nmsfadmin\ntelnetd\nsys\nklog\npostfix\nservice\nlist\nirc\nftp\ntomcat55\nsync\nuucp" > smb_users.txt</strong>
 
+<em>Comando: echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
+o símbolo > cria um arquivo, e smb_users.txt é o nome do arquivo que será criado.</em>
