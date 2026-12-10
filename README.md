@@ -16,5 +16,5 @@ Os arquivos tanto de usuários quanto de senhas são necessários para a ferrame
 ## [Enumeração de Rede com a Ferramenta Medusa no serviço FTP](./docs/e-enum-medusa-ftp.md)
 A enumeração de Rede para encontrar vulnerabilidade em login e senha no serviço FTP.
 
-## [Ataque de Brute Force em Formulário Web pela Ferramenta Medusa](./docs/f-enum-medusa-web.md)
+## [Ataque de Brute Force em Formulário Web pela Ferramenta Hydra](./docs/f-enum-hydra-web.md)
 Buscar vulnerabilidades em formulário web da máquina virtual de teste Metasploitable.
