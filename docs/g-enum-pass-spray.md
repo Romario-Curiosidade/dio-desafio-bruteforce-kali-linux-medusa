@@ -12,4 +12,4 @@ Portanto, utilize o comando <strong>enum4linux -a 192.168.56.101 | tee enum4_out
 
 Então você está fazendo a busca por informações pertinentes pelo comando enum4linux com todas as enumerações possíveis do parâmetro -a (all), no IP alvo 192.168.56.101 e depois você usa o pipe(|) para continuar o comando jogando o conteúdo de saída adquirido para um arquivo de texto enum4_output.txt. Economizando tempo ao fazer dois comandos de uma só vez.</p>
 
-![Nova máquina virtual](../imagens/m-enum-smb-resultado.png)
+![Nova máquina virtual](../imagens/m-enum-smb-arquivo.png)
