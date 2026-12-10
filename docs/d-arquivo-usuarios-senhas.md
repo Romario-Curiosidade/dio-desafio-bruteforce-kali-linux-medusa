@@ -11,7 +11,7 @@ Utilize o comando no Linux chamado echo para criar e escrever em um arquivo de t
 <em>Comando: echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
 o símbolo > cria um arquivo, e users.txt é o nome do arquivo que será criado.</em>
 
-Agora, faça o mesmo procedimento para criar um arquivo de senhas comuns.
+<br>Agora, faça o mesmo procedimento para criar um arquivo de senhas comuns.
 
 ![Nova máquina virtual](../imagens/i-criacao-arquivo-senhas.png)
 
