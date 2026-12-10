@@ -6,4 +6,4 @@ Nessa didática, o cenário é o seguinte você já conseguiu um acesso externo 
 
 Portanto, utilize o comando <strong>enum4linux -a 192.168.56.101 | tee enum4_output.txt</strong>
 
-
+![Nova máquina virtual](../imagens/m-enum-smb.png)
