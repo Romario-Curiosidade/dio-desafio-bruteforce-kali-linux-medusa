@@ -21,6 +21,7 @@ Agora, com o comando <strong>less enum4_output.txt</strong>
 <br><br>
 
 O comando Less pergunta se queremos ver mesmo o arquivo, porque ele encontrou caracteres que podem identificar um arquivo como binário. <strong>Apenas coloque Y.</strong>
+
 ![Nova máquina virtual](../imagens/m-enum-smb-arquivo-a.png)
 
 <br><br>
