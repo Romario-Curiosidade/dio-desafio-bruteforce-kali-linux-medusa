@@ -60,7 +60,9 @@ Por fim, coloque o comando da ferramenta da Medusa.
 
 <strong>medusa -h 192.168.56.101 -U smb_users.txt -P senhas_spray.txt -M smbnt -t 2 -T 50</strong>
 
-<p style="text-align: justify;"><em>Comando: A ferramenta medusa para fazer o Password Spraying, o parâmetro -h que será o IP alvo do ataque, parâmetro -U para colocar o campo de usuários, no caso o arquivo texto smb_users.txt que contém alguns nomes comuns de login, parâmetro -P  para colocar o campo de senha, no caso o arquivo texto pass.txt que contém algumas senhas comuns, o parâmetro -M é o Método ou serviço que será observado, no caso o serviço FTP e o parâmetro -t é os threads que são os processos ao mesmo tempo que executarão essa tarefa. Assim dando velocidade a pesquisa.</em></p>
+<p style="text-align: justify;"><em>Comando: A ferramenta medusa para fazer o Password Spraying, o parâmetro -h que será o IP alvo do ataque, parâmetro -U para colocar a lista de usuários, no caso o arquivo texto smb_users.txt que contém os logins encontrados na nossa pesquisa do enum4linux, o parâmetro -P  para colocar as senhas mais comuns utilizadas, no caso o arquivo texto senhas_spray.txt que contém algumas senhas comuns que são mundialmente usadas, o parâmetro -M é o Método ou serviço que será observado, no caso smbnt, que é um módulo de ataques via SMB, e o parâmetro -t é os threads que são os processos ao mesmo tempo que executarão essa tarefa, e o parâmetro -T (em maiúsculo) define o número total de hosts que serão testados simultaneamente. Assim dando velocidade a pesquisa.</em></p>
+
+Observação: Como no nosso caso só estamos testando um host apenas o parâmetro -T (maiúsculo) é somente ilustrativo.
 
 
 
