@@ -43,4 +43,6 @@ o símbolo > cria um arquivo, e smb_users.txt é o nome do arquivo que será cri
 
 <br><br>
 
+Crie um arquivo com as senhas mais comuns que são utilizadas.
+
 ![Nova máquina virtual](../imagens/m-enum-smb-senhas-spray.png)
