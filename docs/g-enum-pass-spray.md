@@ -66,7 +66,7 @@ Observação: Como no nosso caso só estamos testando um host apenas o parâmetr
 
 <br><br>
 
-<p style="text-align: justify;">O resultado da Medusa: O ACCOUNT CHECK é a tentativa, e foi alcançado o sucesso pelo <strong>ACCOUNT FOUND</strong> o login é msfadmin e a senha é msfadmin, foram 140 tentativas no total, pois eram 35 usuários e 4 senhas usadas. Até 4 senhas, eu considero silencioso, normalmente as empresas bloqueiam as senhas após 5 tentativas. Você pode fazer um Password spraying com menos senhas uma por vez também é muito válido.</p>
+<p style="text-align: justify;">O resultado da Medusa: O ACCOUNT CHECK é a tentativa, e foi alcançado o sucesso pelo <strong>ACCOUNT FOUND</strong>, o login é msfadmin e a senha é msfadmin, foram 140 tentativas no total, pois eram 35 usuários e 4 senhas usadas. Até 4 senhas, eu considero silencioso, normalmente as empresas bloqueiam as senhas após 5 tentativas. Você pode fazer um Password spraying com menos senhas uma por vez também é muito válido.</p>
 
 ![Nova máquina virtual](../imagens/m-enum-smb-medusa-final.png)
 
