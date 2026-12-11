@@ -66,6 +66,8 @@ Observação: Como no nosso caso só estamos testando um host apenas o parâmetr
 
 <br><br>
 
+![Nova máquina virtual](../imagens/m-enum-smb-medusa-final.png)
+
 
 
 
