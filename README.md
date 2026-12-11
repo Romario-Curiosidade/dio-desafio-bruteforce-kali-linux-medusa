@@ -1,6 +1,8 @@
 # Dio Desafio de Brute Force com Kali Linux e Medusa
 Um desafio para visualizar e contemplar as técnicas essenciais de cybersegurança no Kali Linux, e operando os testes em uma máquina linux chamada Metasploitable 2.
 
+<br>
+
 ## [Configurar ambiente Linux](./docs/a-configurar-vms.md)
 Com a ajuda do Gerenciador VirtualBox para analisar duas máquinas virtuais uma máquina a "Cobaia", e a outra máquina Kali-Linux com a ferramenta Medusa.
 
