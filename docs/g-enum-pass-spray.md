@@ -54,6 +54,8 @@ o símbolo > cria um arquivo, e senhas_spray.txt é o nome do arquivo que será 
 
 <br><br>
 
+![Nova máquina virtual](../imagens/m-enum-smb-medusa.png)
+
 
 
 
