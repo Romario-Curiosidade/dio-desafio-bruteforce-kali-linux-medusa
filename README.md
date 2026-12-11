@@ -22,4 +22,4 @@ Buscar vulnerabilidades em formulário web da máquina virtual de teste Metasplo
 ## [A Técnica de Ataque Password Spraying e como utilizar no serviço SMB](./docs/g-enum-pass-spray.md)
 A técnica silenciosa Password Spraying para a obtenção de credenciais de acesso.
 
-<H3>Eu, Romario agradeço a instrutora da Digital Innovation One, Isadora Ferrão por esse conteúdo de Cybersegurança maravilhoso!</H3>
+<H3>Eu, Romario agradeço primeiramente a Deus por essa oportunidade, a instrutora da Digital Innovation One, Isadora Ferrão por esse conteúdo de Cybersegurança maravilhoso!</H3>
