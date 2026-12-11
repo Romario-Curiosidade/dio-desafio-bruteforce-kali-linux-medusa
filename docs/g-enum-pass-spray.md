@@ -32,7 +32,7 @@ Esse é o resultado mais valioso nesse arquivo enum4_output.txt, pois encontramo
 
 <br><br>
 
-Bom, crie um arquivo com os usuários encontrados o nome que eu usei foi smb_users.txt
+Bom, crie um arquivo com os usuários encontrados o nome do arquivo foi chamado smb_users.txt
 
 ![Nova máquina virtual](../imagens/m-enum-smb-smbusers.png)
 
@@ -43,6 +43,6 @@ o símbolo > cria um arquivo, e smb_users.txt é o nome do arquivo que será cri
 
 <br><br>
 
-Crie um arquivo com as senhas mais comuns que são utilizadas.
+Crie um arquivo com as senhas mais comuns que são utilizadas, o nome do arquivo foi chamado senhas_spray.txt
 
 ![Nova máquina virtual](../imagens/m-enum-smb-senhas-spray.png)
