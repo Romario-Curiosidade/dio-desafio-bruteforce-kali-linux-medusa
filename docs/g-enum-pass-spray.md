@@ -52,6 +52,8 @@ Crie um arquivo com as senhas mais comuns que são utilizadas, o nome do arquivo
 <em>Comando: echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
 o símbolo > cria um arquivo, e senhas_spray.txt é o nome do arquivo que será criado.</em>
 
-<Br><br>
+<br><br>
+
+
 
 
