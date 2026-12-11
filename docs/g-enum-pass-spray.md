@@ -64,6 +64,10 @@ Por fim, coloque o comando da ferramenta da Medusa.
 
 Observação: Como no nosso caso só estamos testando um host apenas o parâmetro -T (maiúsculo) é somente ilustrativo.
 
+<br><br>
+
+
+
 
 
 
