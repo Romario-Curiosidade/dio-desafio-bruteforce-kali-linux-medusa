@@ -46,3 +46,9 @@ o símbolo > cria um arquivo, e smb_users.txt é o nome do arquivo que será cri
 Crie um arquivo com as senhas mais comuns que são utilizadas, o nome do arquivo foi chamado senhas_spray.txt
 
 ![Nova máquina virtual](../imagens/m-enum-smb-senhas-spray.png)
+
+<strong>echo -e "password\n123456\nWelcome123\nmsfadmin" > senhas_spray.txt</strong>
+
+<em>Comando: echo - exibe um texto, o parâmetro -e vai interpretar as barras, a barra \n cria uma linha (Quebra de linha),
+o símbolo > cria um arquivo, e senhas_spray.txt é o nome do arquivo que será criado.</em>
+
